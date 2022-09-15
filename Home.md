@@ -1,9 +1,3 @@
-### Sample Credentials
+## Table of Contents
 
-* see https://github.com/digitalcredentials/docs/issues/10 for examples
-
-### Community Sample Credentials
-
-```js
-// add here!
-```
+* [Sample Credentials](https://github.com/digitalcredentials/docs/wiki/Sample-DCC-compatible-Credentials)
